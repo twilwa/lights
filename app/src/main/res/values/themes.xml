@@ -1,0 +1,5 @@
+<!-- ABOUTME: Defines the app theme wrapper used by the single-activity Compose shell. -->
+<!-- ABOUTME: Keeps the Android window theme aligned with the Compose Material 3 experience. -->
+<resources>
+    <style name="Theme.HouseLights" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>

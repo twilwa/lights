@@ -1,0 +1,5 @@
+<!-- ABOUTME: Defines user-facing string resources for the HouseLights app shell. -->
+<!-- ABOUTME: Keeps app naming and shared labels out of Kotlin source where possible. -->
+<resources>
+    <string name="app_name">HouseLights</string>
+</resources>
