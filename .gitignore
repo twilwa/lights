@@ -143,6 +143,12 @@ vite.config.ts.timestamp-*
 .tools/
 .jj/
 
+# Android / Gradle build outputs
+.gradle/
+**/build/
+local.properties
+captures/
+
 # Temporary agent artifacts
 scratchpad/*
 !scratchpad/.gitkeep
